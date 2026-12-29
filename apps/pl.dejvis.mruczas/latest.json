@@ -1,9 +1,9 @@
 {
   "packageId": "pl.dejvis.mruczas",
-  "versionCode": 118,
-  "versionName": "0.5.0",
-  "fileName": "Mruczas-0.5.0-118.apk",
-  "size": 72846192,
-  "sha256": "a275b4a0da2e54a96739e6b3c8fda97a2781e5dad809dfd55f48cfde660b94ba",
-  "notes": ""
+  "versionCode": 119,
+  "versionName": "0.5.7",
+  "fileName": "Mruczas-0.5.7-119.apk",
+  "size": 73304944,
+  "sha256": "9a30361a2cb7e6ffe94b5261a8d9c3ed7366abb745f1cede43ef9594f44546b8",
+  "notes": "Wspólne przypomnienia w sieci domowej, prostsze oznaczanie porcji i nowe ustawienia. Pełna synchronizacja wymaga API 0.5.7 i aktualizacji wszystkich telefonów."
 }
