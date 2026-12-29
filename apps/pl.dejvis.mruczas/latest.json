@@ -1,9 +1,9 @@
 {
   "packageId": "pl.dejvis.mruczas",
-  "versionCode": 119,
-  "versionName": "0.5.7",
-  "fileName": "Mruczas-0.5.7-119.apk",
-  "size": 73304944,
-  "sha256": "9a30361a2cb7e6ffe94b5261a8d9c3ed7366abb745f1cede43ef9594f44546b8",
-  "notes": "Wspólne przypomnienia w sieci domowej, prostsze oznaczanie porcji i nowe ustawienia. Pełna synchronizacja wymaga API 0.5.7 i aktualizacji wszystkich telefonów."
+  "versionCode": 120,
+  "versionName": "0.6.1",
+  "fileName": "Mruczas-0.6.1-120.apk",
+  "size": 73354096,
+  "sha256": "be810d7fc1b342bb52d685c688a634472ca0e4aa227856ca61535e34214d929e",
+  "notes": "Kalendarze Google i Samsung, wspólne terminy, dyktowanie i tekst od asystenta. Nowe funkcje wymagają API 0.6.1. Kalendarz połącz na jednym telefonie w ustawieniach."
 }
